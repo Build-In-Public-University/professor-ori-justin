@@ -1,0 +1,35 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Justin",
+  "slug": "justin",
+  "repo": "professor-ori-justin",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 35,
+  "active_days": 8,
+  "first_seen": "2025-06-25T16:03:50.507000+00:00",
+  "last_seen": "2025-12-02T20:19:12.803000+00:00",
+  "top_channels": [
+    {
+      "channel": "🎵poser-log",
+      "messages": 28
+    },
+    {
+      "channel": "general",
+      "messages": 6
+    },
+    {
+      "channel": "⛩️suntzoogways-log",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Defender",
+      "count": 9
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/justin?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.532827+00:00"
+}
